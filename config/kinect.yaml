@@ -1,0 +1,12 @@
+kinect_v1_node:
+  ros__parameters:
+    device_index: 0
+    depth_registered: true
+    use_ir: false
+    reliable_qos: false
+    rgb_frame_id: "kinect_rgb_optical_frame"
+    ir_frame_id: "kinect_ir_optical_frame"
+    depth_frame_id: "kinect_depth_optical_frame"
+    rgb_camera_info_url: "package://kinect_3d_scanner_bringup/config/calibration/rgb.yaml"
+    ir_camera_info_url: "package://kinect_3d_scanner_bringup/config/calibration/ir.yaml"
+    depth_camera_info_url: ""
