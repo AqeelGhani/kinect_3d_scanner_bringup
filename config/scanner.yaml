@@ -13,8 +13,13 @@ kinect_v1_node:
 
 reconstructor_node:
   ros__parameters:
+    rgb_topic: "/kinect/video/image_raw"
+    depth_topic: "/kinect/depth/image_raw"
+    camera_info_topic: "/kinect/video/camera_info"
     use_cuda: false
     cuda_block_count: 15000
+    min_free_vram_mb: 600.0
+    max_block_usage_ratio: 0.85
     world_frame_id: "world"
     link_frame_id: "kinect_link"
     min_depth_m: 0.40
@@ -31,4 +36,4 @@ reconstructor_node:
     reloc_max_rmse: 0.020
     publish_interval: 10
     model_update_interval: 15
-    output_mesh_path: "reconstructed_mesh.ply"
+    output_mesh_path: "/saved_mesh/reconstructed_testing.ply"
