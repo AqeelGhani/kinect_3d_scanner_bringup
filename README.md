@@ -42,7 +42,7 @@ kinect_3d_scanner_bringup/
 * **Hardware:** Microsoft Xbox 360 Kinect v1 (Model 1414 / 1473) with USB power adapter
 * **Dependencies:**
   * [`kinectv1_ros2`](https://github.com/AqeelGhani/kinectv1_ros2) (libfreenect ROS 2 driver)
-  * [`object_reconstructor_ros2`](https://github.com/AqeelGhani/object_reconstruction_ros2) (Open3D C++ TSDF reconstruction component)
+  * [`object_reconstructor_ros2`](https://github.com/AqeelGhani/object_reconstructor_ros2) (Open3D C++ TSDF reconstruction component)
 
 ### 2. Clone and Build the Workspace
 
@@ -51,7 +51,7 @@ mkdir -p ~/kinect_3d_scanner_ws/src
 cd ~/kinect_3d_scanner_ws/src
 
 git clone https://github.com/AqeelGhani/kinectv1_ros2.git
-git clone https://github.com/AqeelGhani/object_reconstruction_ros2.git
+git clone https://github.com/AqeelGhani/object_reconstructor_ros2.git
 git clone https://github.com/AqeelGhani/kinect_3d_scanner_bringup.git
 
 cd ~/kinect_3d_scanner_ws
