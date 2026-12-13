@@ -36,4 +36,4 @@ reconstructor_node:
     reloc_max_rmse: 0.020
     publish_interval: 10
     model_update_interval: 15
-    output_mesh_path: "/saved_mesh/reconstructed_testing.ply"
+    output_mesh_path: "saved_mesh/reconstructed_testing.ply"
